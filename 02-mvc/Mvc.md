@@ -1,0 +1,25 @@
+# 2. MVC開発手順
+
+## 2.1. マイグレーション
+- マイグレーションファイルの作成
+  - php artisan make:migration create_messages_table --create=messages
+- マイグレーションの実行
+  - php artisan migrate
+- テストデータの投入
+  - `insert into messages (body) VALUE ('Hello World!');`
+  - `insert into messages (body) VALUE ('Hello Laravel!');`
+
+## 2.2 モデルの作成
+- モデルの作成
+  - `php artisan make:model Message`
+
+## 2.3 コントローラの作成
+- コントローラの作成
+  - php artisan make:controller MessageController
+
+## 2.4 ルーティングの設定
+- MessageController#indexアクションのルーティング設定
+
+## 2.5 ビューの生成
+- MessageController#indexのビュー作成
+
