@@ -10,7 +10,7 @@
 - ユーザーの作成(laravelusr未作成の場合)
   - `GRANT ALL PRIVILEGES ON laravel_base_11.* TO laravelusr@"%" IDENTIFIED BY 'laravelpass';`
 - ユーザーの権限の付与(laravelusr作成済みの場合)
-  - `GRANT ALL PRIVILEGES ON laravel_base_11.* TO laravelusr@"%"`
+  - `GRANT ALL PRIVILEGES ON laravel_base_11.* TO laravelusr@"%";`
 
 ## 1.3. DB接続の定義  
 Laravelアプリケーションのデータベース接続設定は「**.env**」に定義される。
